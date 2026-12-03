@@ -40,6 +40,11 @@ C#
 # Cozy Fall Game Jam 2026
 This game was created in approximately 2 days for Cozy Fall Game Jam 2026.
 
+# Screenshots
+<img width="580" height="322" alt="04 12 2026_02 20 10_REC" src="https://github.com/user-attachments/assets/9df97677-71c9-48a6-96bd-9f9e1534fed6" />
+<img width="592" height="330" alt="04 12 2026_02 19 28_REC" src="https://github.com/user-attachments/assets/f17ee176-1d03-4726-9eac-56d779430b52" />
+
+
 # Assets used
 - Background from https://craftpix.net/freebies/free-pixel-sky-with-parallax-clouds-for-2d-games/?srsltid=AU7gw4WFxiYrEgnN2ea9oOzFTsmYFf9fF74mCT14qiu4zp0MLzBExFaD
 - Interactie pixel water by Cainos from unity asset store 
